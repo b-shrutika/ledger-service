@@ -79,7 +79,7 @@ Each transaction produces two ledger entries — one `DEBIT` (from the source ac
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/backend-ledger.git
+git clone https://github.com/b-shrutika/ledger-service.git
 cd backend-ledger
 npm install
 ```
